@@ -1,3 +1,4 @@
+using System.Text.Json.Serialization;
 using TravelApi.Interfaces;
 using TravelApi.Middleware;
 using TravelApi.Services;
@@ -5,10 +6,14 @@ using TravelApi.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.AddControllers();
+builder.Services
+    .AddControllers()
+    .AddJsonOptions(options =>
+        options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddSingleton<ITripService, TripService>();
+builder.Services.AddSingleton<IUserService, UserService>();
 
 var app = builder.Build();
 app.UseErrorHandling();
