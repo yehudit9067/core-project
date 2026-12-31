@@ -1,8 +1,7 @@
 namespace TravelApi.Middleware;
 
-/// <summary>
+
 /// חוסם את כל הבקשות ומחזיר 503 כאשר "MaintenanceMode" מוגדר ל-true ב-appsettings.
-/// </summary>
 public class MaintenanceMiddleware
 {
     private readonly RequestDelegate _next;

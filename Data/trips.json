@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "Id": "36f9b4af-fe67-45c2-b575-7f2bb519f73f",
+    "Name": "\u05DE\u05E7\u05D5\u05DE\u05D5\u05EA \u05E7\u05D3\u05D5\u05E9\u05D9\u05DD",
+    "Destination": "\u05D9\u05E9\u05E8\u05D0\u05DC",
+    "StartDate": "2027-01-20",
+    "EndDate": "2027-01-22",
+    "Description": "\u05D8\u05D9\u05D5\u05DC \u05DC\u05D9\u05E8\u05D5\u05E9\u05DC\u05D9\u05DD \u05DC\u05DB\u05D5\u05EA\u05DC \u05D4\u05DE\u05E2\u05E8\u05D1\u05D9 \u05D5\u05DC\u05E7\u05D1\u05E8\u05D9 \u05E6\u05D3\u05D9\u05E7\u05D9\u05DD \u05D1\u05D9\u05E9\u05E8\u05D0\u05DC",
+    "Budget": 1500
+  }
+]
