@@ -10,8 +10,7 @@ builder.Services
     .AddControllers()
     .AddJsonOptions(options =>
         options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddOpenApi();
 builder.Services.AddSingleton<ITripService, TripService>();
 builder.Services.AddSingleton<IUserService, UserService>();
 
@@ -21,8 +20,9 @@ app.UseErrorHandling();
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
+    app.MapOpenApi();
+    app.UseSwaggerUI(options =>
+        options.SwaggerEndpoint("/openapi/v1.json", "TravelApi v1"));
 }
 
 // Maintenance middleware goes right after Swagger, so the Swagger UI stays reachable.

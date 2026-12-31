@@ -100,7 +100,7 @@ public class UserService : IUserService
         request.Email.Trim(),
         request.Role,
         DateOnly.FromDateTime(DateTime.UtcNow));
-      
+
 
     private static List<User> Load(string filePath)
     {
